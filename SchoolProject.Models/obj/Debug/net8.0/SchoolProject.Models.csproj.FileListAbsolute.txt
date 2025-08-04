@@ -1,0 +1,12 @@
+C:\demo\SchoolProject.Web\SchoolProject.Models\bin\Debug\net8.0\SchoolProject.Models.deps.json
+C:\demo\SchoolProject.Web\SchoolProject.Models\bin\Debug\net8.0\SchoolProject.Models.dll
+C:\demo\SchoolProject.Web\SchoolProject.Models\bin\Debug\net8.0\SchoolProject.Models.pdb
+C:\demo\SchoolProject.Web\SchoolProject.Models\obj\Debug\net8.0\SchoolProject.Models.csproj.AssemblyReference.cache
+C:\demo\SchoolProject.Web\SchoolProject.Models\obj\Debug\net8.0\SchoolProject.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\demo\SchoolProject.Web\SchoolProject.Models\obj\Debug\net8.0\SchoolProject.Models.AssemblyInfoInputs.cache
+C:\demo\SchoolProject.Web\SchoolProject.Models\obj\Debug\net8.0\SchoolProject.Models.AssemblyInfo.cs
+C:\demo\SchoolProject.Web\SchoolProject.Models\obj\Debug\net8.0\SchoolProject.Models.csproj.CoreCompileInputs.cache
+C:\demo\SchoolProject.Web\SchoolProject.Models\obj\Debug\net8.0\SchoolProject.Models.dll
+C:\demo\SchoolProject.Web\SchoolProject.Models\obj\Debug\net8.0\refint\SchoolProject.Models.dll
+C:\demo\SchoolProject.Web\SchoolProject.Models\obj\Debug\net8.0\SchoolProject.Models.pdb
+C:\demo\SchoolProject.Web\SchoolProject.Models\obj\Debug\net8.0\ref\SchoolProject.Models.dll

@@ -1,0 +1,15 @@
+C:\demo\SchoolProject.Web\SchoolProject.Repositories\bin\Debug\net8.0\SchoolProject.Repositories.deps.json
+C:\demo\SchoolProject.Web\SchoolProject.Repositories\bin\Debug\net8.0\SchoolProject.Repositories.dll
+C:\demo\SchoolProject.Web\SchoolProject.Repositories\bin\Debug\net8.0\SchoolProject.Repositories.pdb
+C:\demo\SchoolProject.Web\SchoolProject.Repositories\bin\Debug\net8.0\SchoolProject.Models.dll
+C:\demo\SchoolProject.Web\SchoolProject.Repositories\bin\Debug\net8.0\SchoolProject.Models.pdb
+C:\demo\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\SchoolProject.Repositories.csproj.AssemblyReference.cache
+C:\demo\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\SchoolProject.Repositories.GeneratedMSBuildEditorConfig.editorconfig
+C:\demo\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\SchoolProject.Repositories.AssemblyInfoInputs.cache
+C:\demo\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\SchoolProject.Repositories.AssemblyInfo.cs
+C:\demo\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\SchoolProject.Repositories.csproj.CoreCompileInputs.cache
+C:\demo\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\SchoolProject.Repositories.csproj.CopyComplete
+C:\demo\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\SchoolProject.Repositories.dll
+C:\demo\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\refint\SchoolProject.Repositories.dll
+C:\demo\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\SchoolProject.Repositories.pdb
+C:\demo\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\ref\SchoolProject.Repositories.dll

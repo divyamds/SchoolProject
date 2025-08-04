@@ -1,0 +1,15 @@
+C:\demo\SchoolProject.Web\SchoolProject.ViewModels\bin\Debug\net8.0\SchoolProject.ViewModels.deps.json
+C:\demo\SchoolProject.Web\SchoolProject.ViewModels\bin\Debug\net8.0\SchoolProject.ViewModels.dll
+C:\demo\SchoolProject.Web\SchoolProject.ViewModels\bin\Debug\net8.0\SchoolProject.ViewModels.pdb
+C:\demo\SchoolProject.Web\SchoolProject.ViewModels\obj\Debug\net8.0\SchoolProject.ViewModels.csproj.AssemblyReference.cache
+C:\demo\SchoolProject.Web\SchoolProject.ViewModels\obj\Debug\net8.0\SchoolProject.ViewModels.GeneratedMSBuildEditorConfig.editorconfig
+C:\demo\SchoolProject.Web\SchoolProject.ViewModels\obj\Debug\net8.0\SchoolProject.ViewModels.AssemblyInfoInputs.cache
+C:\demo\SchoolProject.Web\SchoolProject.ViewModels\obj\Debug\net8.0\SchoolProject.ViewModels.AssemblyInfo.cs
+C:\demo\SchoolProject.Web\SchoolProject.ViewModels\obj\Debug\net8.0\SchoolProject.ViewModels.csproj.CoreCompileInputs.cache
+C:\demo\SchoolProject.Web\SchoolProject.ViewModels\obj\Debug\net8.0\SchoolProject.ViewModels.dll
+C:\demo\SchoolProject.Web\SchoolProject.ViewModels\obj\Debug\net8.0\refint\SchoolProject.ViewModels.dll
+C:\demo\SchoolProject.Web\SchoolProject.ViewModels\obj\Debug\net8.0\SchoolProject.ViewModels.pdb
+C:\demo\SchoolProject.Web\SchoolProject.ViewModels\obj\Debug\net8.0\ref\SchoolProject.ViewModels.dll
+C:\demo\SchoolProject.Web\SchoolProject.ViewModels\bin\Debug\net8.0\SchoolProject.Models.dll
+C:\demo\SchoolProject.Web\SchoolProject.ViewModels\bin\Debug\net8.0\SchoolProject.Models.pdb
+C:\demo\SchoolProject.Web\SchoolProject.ViewModels\obj\Debug\net8.0\SchoolProject.ViewModels.csproj.CopyComplete
